@@ -18,7 +18,7 @@
                             </div>
                         </div>
                     </div>
-                    <button class="edit-profile-btn" @click="state.showEditModal = true">
+                    <button class="edit-profile-btn" @click="router.push({ name: 'profileEdit' })">
                         <span>✏️</span>
                         <span>프로필 수정</span>
                     </button>
@@ -92,7 +92,14 @@
                                     총 결제금액: <strong>{{ order.total.toLocaleString() }}원</strong>
                                 </div>
                                 <div class="order-actions">
-                                    <BaseButton variant="secondary" size="small" outlined>주문 상세</BaseButton>
+                                    <BaseButton
+                                        variant="secondary"
+                                        size="small"
+                                        outlined
+                                        @click="router.push({ name: 'orderDetail', params: { id: order.id }, query: { status: order.status } })"
+                                    >
+                                        주문 상세
+                                    </BaseButton>
                                     <BaseButton v-if="order.status === 'delivered'" variant="primary" size="small">
                                         리뷰 작성
                                     </BaseButton>
@@ -485,7 +492,7 @@ const removeFromWishlist = (productId: number) => {
 }
 
 .profile-banner {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
     border-radius: 1rem;
     padding: 2rem;
     display: flex;
@@ -521,7 +528,7 @@ const removeFromWishlist = (productId: number) => {
 .avatar-placeholder {
     font-size: 2.5rem;
     font-weight: 700;
-    color: #6366f1;
+    color: var(--color-primary-700);
 }
 
 .profile-details {
@@ -654,8 +661,8 @@ const removeFromWishlist = (productId: number) => {
     }
 
     &.active {
-        background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-        color: white;
+        background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+        color: #ffffff;
     }
 }
 
@@ -809,7 +816,7 @@ const removeFromWishlist = (productId: number) => {
 
     strong {
         font-size: 1.25rem;
-        color: #6366f1;
+        color: var(--color-primary-700);
     }
 }
 

@@ -286,7 +286,7 @@ const handleSignUp = async () => {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #917056;
     padding: 1.5rem 1rem;
 }
 
@@ -404,7 +404,7 @@ const handleSignUp = async () => {
 .form-title {
     font-size: 2rem;
     font-weight: 700;
-    color: #1f2937;
+    color: #917056;
     margin: 0 0 0.5rem 0;
 }
 
@@ -435,7 +435,7 @@ const handleSignUp = async () => {
 .form-label {
     font-size: 0.875rem;
     font-weight: 600;
-    color: #374151;
+    color: #917056;
 }
 
 .input-wrapper {

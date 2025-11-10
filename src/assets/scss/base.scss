@@ -40,18 +40,18 @@
 
   // Variants - Solid
   &--primary {
-    background-color: #6366f1;
-    color: white !important;
-    border-color: #6366f1;
+    background-color: var(--color-primary, #917056);
+    color: #ffffff !important;
+    border-color: var(--color-primary, #917056);
 
     &:hover:not(:disabled) {
-      background-color: #4f46e5;
-      border-color: #4f46e5;
-      color: white !important;
+      background-color: var(--color-primary-700, #917056);
+      border-color: var(--color-primary-700, #917056);
+      color: #ffffff !important;
     }
 
     .base-button__content {
-      color: white;
+      color: #ffffff;
     }
   }
 
@@ -112,7 +112,7 @@
 
   &--text {
     background-color: transparent;
-    color: #6366f1;
+    color: var(--color-primary-700, #917056);
     border-color: transparent;
 
     &:hover:not(:disabled) {
@@ -124,11 +124,11 @@
   &--outlined {
     &.base-button--primary {
       background-color: transparent;
-      color: #6366f1;
-      border-color: #6366f1;
+      color: var(--color-primary-700, #917056);
+      border-color: var(--color-primary, #917056);
 
       &:hover:not(:disabled) {
-        background-color: #eef2ff;
+        background-color: var(--color-primary-50, #9170561a);
       }
     }
 

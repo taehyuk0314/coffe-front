@@ -329,7 +329,7 @@ const handleSocialLogin = (provider: string) => {
 .form-title {
     font-size: 2rem;
     font-weight: 700;
-    color: #1f2937;
+    color: #917056;
     margin: 0 0 0.5rem 0;
 }
 
@@ -354,7 +354,7 @@ const handleSocialLogin = (provider: string) => {
 .form-label {
     font-size: 0.875rem;
     font-weight: 600;
-    color: #374151;
+    color: #917056;
 }
 
 .input-wrapper {

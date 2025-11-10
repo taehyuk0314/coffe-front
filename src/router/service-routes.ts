@@ -31,6 +31,11 @@ export const serviceRoutes: RouteRecordRaw[] = [
         component: ()=> import('@/views/product/ProductsPage.vue')
     },
     {
+        path: '/products/:id',
+        name: 'productDetail',
+        component: ()=> import('@/views/product/ProductDetailPage.vue')
+    },
+    {
         path: '/support',
         name: 'support',
         component: ()=> import('@/views/support/SupportPage.vue')
@@ -41,6 +46,11 @@ export const serviceRoutes: RouteRecordRaw[] = [
         component: ()=> import('@/views/mypage/MyPage.vue')
     },
     {
+        path: '/mypage/edit',
+        name: 'profileEdit',
+        component: ()=> import('@/views/mypage/ProfileEditPage.vue')
+    },
+    {
         path: '/cart',
         name: 'cart',
         component: ()=> import('@/views/cart/CartPage.vue')
@@ -49,5 +59,10 @@ export const serviceRoutes: RouteRecordRaw[] = [
         path: '/payment',
         name: 'payment',
         component: ()=> import('@/views/payment/PaymentPage.vue')
+    },
+    {
+        path: '/orders/:id',
+        name: 'orderDetail',
+        component: ()=> import('@/views/order/OrderDetailPage.vue')
     }
 ];

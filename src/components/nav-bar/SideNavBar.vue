@@ -6,7 +6,7 @@
                 <div class="main-nav-content">
                     <!-- 로고 -->
                     <div class="logo-section">
-                        <button @click="router.push({ name: 'products'})" class="logo">
+                        <button @click="router.push({ name: 'home'})" class="logo">
                             <span class="logo-icon">☕</span>
                             <span class="logo-text">Coffee Shop</span>
                         </button>
@@ -194,7 +194,7 @@ const onSearch = () => {
 .logo-text {
     font-size: 1.5rem;
     font-weight: 700;
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    background: #917056;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -222,8 +222,8 @@ const onSearch = () => {
 
     &:focus {
         outline: none;
-        border-color: #6366f1;
-        box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        border-color: #917056;
+        box-shadow: 0 0 0 3px rgba(145, 112, 86, 0.15);
     }
 
     &::placeholder {
@@ -234,7 +234,7 @@ const onSearch = () => {
 .search-button {
     position: absolute;
     right: 0.5rem;
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+    background: #917056;
     border: none;
     border-radius: 50%;
     width: 2.5rem;
@@ -331,9 +331,9 @@ const onSearch = () => {
     font-family: inherit;
 
     &:hover {
-        background: #6366f1;
+        background: #917056;
         color: white;
-        border-color: #6366f1;
+        border-color: #917056;
     }
 }
 
@@ -348,7 +348,7 @@ const onSearch = () => {
 }
 
 .nav-link {
-    color: #4b5563;
+    color: #917056;
     text-decoration: none;
     font-weight: 500;
     padding: 0.5rem 0;
@@ -356,11 +356,11 @@ const onSearch = () => {
     transition: color 0.2s;
 
     &:hover {
-        color: #6366f1;
+        color: #917056;
     }
 
     &.active {
-        color: #6366f1;
+        color: #917056;
 
         &::after {
             content: '';
@@ -369,7 +369,7 @@ const onSearch = () => {
             left: 0;
             right: 0;
             height: 2px;
-            background: #6366f1;
+            background: #917056;
         }
     }
 }
@@ -462,7 +462,7 @@ const onSearch = () => {
 
     &:hover {
         background: #f3f4f6;
-        color: #6366f1;
+        color: #917056;
     }
 }
 

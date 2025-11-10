@@ -272,7 +272,7 @@ const goPayment = () => {
   margin: 0 0 1.25rem 0;
   font-size: 1.75rem;
   font-weight: 800;
-  color: #111827;
+  color: #917056;
 }
 
 .cart-grid {
@@ -345,7 +345,7 @@ const goPayment = () => {
 
 .item-title {
   font-weight: 700;
-  color: #111827;
+  color: #917056;
 }
 
 .item-option {
@@ -403,7 +403,7 @@ const goPayment = () => {
 
 .price-current {
   font-weight: 800;
-  color: #111827;
+  color: #917056;
 }
 
 .price-original {

@@ -737,7 +737,7 @@ const handleSubmit = async () => {
   margin: 2rem auto 3rem;
   padding: 3rem;
   border-radius: 1.5rem;
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
   display: flex;
   gap: 2rem;
   overflow: hidden;
@@ -883,7 +883,7 @@ const handleSubmit = async () => {
   font-size: 1.75rem;
   font-weight: 700;
   margin: 0;
-  color: #1f2937;
+  color: #917056;
 }
 
 .section-subtitle {
@@ -988,12 +988,12 @@ const handleSubmit = async () => {
   width: 3rem;
   height: 3rem;
   border-radius: 0.75rem;
-  background: #eef2ff;
+  background: var(--color-primary-50);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 1.5rem;
-  color: #4f46e5;
+  color: var(--color-primary-700);
 }
 
 .category-card__title {
@@ -1192,7 +1192,7 @@ const handleSubmit = async () => {
   margin: 0;
   font-size: 1.15rem;
   font-weight: 600;
-  color: #1f2937;
+  color: #917056;
 }
 
 .notice-list {
@@ -1242,7 +1242,7 @@ const handleSubmit = async () => {
 }
 
 .notice-text {
-  color: #374151;
+  color: #917056;
   font-weight: 500;
 }
 
@@ -1262,7 +1262,7 @@ const handleSubmit = async () => {
   margin: 0;
   font-size: 1.15rem;
   font-weight: 600;
-  color: #1f2937;
+  color: #917056;
 }
 
 .timeline-steps {
@@ -1346,7 +1346,7 @@ const handleSubmit = async () => {
 }
 
 .ticket-card__info {
-  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  background: #917056;
   border-radius: 1.25rem;
   padding: 2rem;
   display: flex;

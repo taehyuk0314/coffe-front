@@ -284,7 +284,7 @@ const placeOrder = async () => {
   margin: 0 0 1.25rem 0;
   font-size: 1.75rem;
   font-weight: 800;
-  color: #111827;
+  color: #917056;
 }
 
 .payment-grid {
@@ -428,17 +428,17 @@ const placeOrder = async () => {
 
 .summary-title { margin: 0 0 0.25rem; font-size: 1.25rem; }
 
-.summary-row { display: flex; align-items: center; justify-content: space-between; color: #374151; }
+.summary-row { display: flex; align-items: center; justify-content: space-between; color: #917056; }
 
 .summary-divider { height: 1px; background: #e5e7eb; }
 
 .summary-total { display: flex; align-items: center; justify-content: space-between; font-size: 1.125rem; font-weight: 800; }
 
-.text-btn { background: none; border: none; color: #6366f1; cursor: pointer; }
+.text-btn { background: none; border: none; color: #917056; cursor: pointer; }
 
 .help-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1rem; }
 
-.help-card h3 { margin: 0 0 0.5rem; }
+.help-card h3 { margin: 0 0 0.5rem; color: #917056; }
 
 .help-card ul { margin: 0; padding-left: 1.1rem; color: #4b5563; }
 

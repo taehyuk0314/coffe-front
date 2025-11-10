@@ -356,8 +356,7 @@ const toggleWishlist = (product: any) => {
 }
 
 const viewProduct = (product: any) => {
-    console.log('상품 상세:', product)
-    // TODO: 상품 상세 페이지로 이동
+    router.push({ name: 'productDetail', params: { id: product.id } })
 }
 
 onMounted(() => {
@@ -388,7 +387,7 @@ onMounted(() => {
 .page-title {
     font-size: 2.5rem;
     font-weight: 700;
-    color: #1f2937;
+    color: #917056;
     margin: 0 0 0.5rem 0;
 }
 
@@ -430,14 +429,14 @@ onMounted(() => {
     font-weight: 500;
 
     &:hover {
-        border-color: #6366f1;
-        color: #6366f1;
+        border-color: var(--color-primary-700);
+        color: var(--color-primary-700);
     }
 
     &.active {
-        background: #6366f1;
-        color: white;
-        border-color: #6366f1;
+        background: var(--color-primary);
+        color: #ffffff;
+        border-color: var(--color-primary);
     }
 }
 
@@ -458,7 +457,7 @@ onMounted(() => {
 
     &:focus {
         outline: none;
-        border-color: #6366f1;
+        border-color: var(--color-primary-700);
     }
 }
 
@@ -472,7 +471,7 @@ onMounted(() => {
     transition: all 0.2s;
 
     &:hover {
-        border-color: #6366f1;
+        border-color: var(--color-primary-700);
     }
 }
 
@@ -523,7 +522,7 @@ onMounted(() => {
 .product-image {
     position: relative;
     height: 250px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
     display: flex;
     align-items: center;
     justify-content: center;
@@ -590,7 +589,7 @@ onMounted(() => {
 
 .product-category {
     font-size: 0.875rem;
-    color: #6366f1;
+    color: var(--color-primary-700);
     font-weight: 600;
     margin-bottom: 0.5rem;
 }
@@ -599,7 +598,7 @@ onMounted(() => {
     font-size: 1.125rem;
     font-weight: 600;
     margin: 0 0 0.5rem 0;
-    color: #1f2937;
+    color: #917056;
 }
 
 .product-description {
@@ -647,7 +646,7 @@ onMounted(() => {
 .product-price {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #6366f1;
+    color: var(--color-primary-700);
 }
 
 /* 빈 상태 */
@@ -663,7 +662,7 @@ onMounted(() => {
 
 .empty-state h3 {
     font-size: 1.5rem;
-    color: #1f2937;
+    color: #917056;
     margin: 0 0 0.5rem 0;
 }
 

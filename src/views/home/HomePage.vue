@@ -245,7 +245,7 @@ const addToCart = (product: any) => {
   align-items: center;
   justify-content: space-between;
   min-height: 600px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #917056;
   color: white;
   padding: 4rem 2rem;
   position: relative;
@@ -437,7 +437,7 @@ const addToCart = (product: any) => {
 .product-image {
   position: relative;
   height: 200px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #917056;
   display: flex;
   align-items: center;
   justify-content: center;

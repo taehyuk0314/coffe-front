@@ -11,6 +11,9 @@
       <router-view />
     </main>
 
+    <!-- 모바일 하단 탭바 -->
+    <mobile-tab-bar v-if="!isAuthPage" />
+
     <!-- 푸터는 로그인/회원가입 페이지에서 숨김 -->
     <footer v-if="!isAuthPage" class="main-footer">
       <div class="footer-container">
@@ -79,6 +82,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import TopBar from '@/components/nav-bar/TopBar.vue'
 import SideNavBar from '@/components/nav-bar/SideNavBar.vue'
+import MobileTabBar from '@/components/nav-bar/MobileTabBar.vue'
 
 const route = useRoute()
 
@@ -90,6 +94,14 @@ const isAuthPage = computed(() => {
 
 <style lang="scss">
 /* 전역 리셋 및 기본 스타일 */
+:root {
+  --color-primary: #917056; /* oatmeal */
+  --color-primary-700: #917056;
+  --color-primary-50: #917056;
+  --gradient-start: #917056;
+  --gradient-end: #917056;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -107,7 +119,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  color: #1f2937;
+  color: #917056;
   background: #ffffff;
   line-height: 1.6;
 }
@@ -188,7 +200,7 @@ button {
   font-size: 1.5rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
-  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -242,7 +254,7 @@ button {
     transition: color 0.2s;
 
     &:hover {
-      color: #6366f1;
+      color: var(--color-primary-700);
     }
   }
 }
@@ -289,6 +301,11 @@ button {
 
   .footer-links {
     align-items: center;
+  }
+
+  /* 모바일에서 하단 탭바 공간 확보 */
+  .main-content {
+    padding-bottom: 72px;
   }
 }
 </style>
