@@ -120,6 +120,18 @@
     }
   }
 
+  // Custom: Light Brown Variant (갈색보다 연한 톤)
+  &--light-brown {
+    background-color: #bfa48f; // lightened brown
+    color: #ffffff;
+    border-color: #bfa48f;
+
+    &:hover:not(:disabled) {
+      background-color: #a88d71;
+      border-color: #a88d71;
+    }
+  }
+
   // Outlined Variants
   &--outlined {
     &.base-button--primary {
@@ -179,6 +191,17 @@
 
       &:hover:not(:disabled) {
         background-color: #eff6ff;
+      }
+    }
+
+    // Outlined Light Brown
+    &.base-button--light-brown {
+      background-color: transparent;
+      color: #bfa48f;
+      border-color: #bfa48f;
+
+      &:hover:not(:disabled) {
+        background-color: rgba(191, 164, 143, 0.12); // #bfa48f1f
       }
     }
   }

@@ -32,7 +32,7 @@
 import { computed } from 'vue'
 
 export interface BaseButtonProps {
-  variant?: 'primary' | 'secondary' | 'success' | 'danger' | 'warning' | 'info' | 'text'
+  variant?: 'primary' | 'secondary' | 'success' | 'danger' | 'warning' | 'info' | 'text' | 'light-brown'
   size?: 'small' | 'medium' | 'large'
   type?: 'button' | 'submit' | 'reset'
   disabled?: boolean

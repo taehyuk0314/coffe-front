@@ -127,10 +127,13 @@
 
 <script setup lang="ts">
 import { reactive, computed, ref } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRouter, useRoute } from 'vue-router'
 import BaseButton from '@/components/base/BaseButton.vue'
+import { useAuthStore } from '@store/auth'
 
 const router = useRouter()
+const route = useRoute()
+const auth = useAuthStore()
 
 const state = reactive({
     id: '' as string,
@@ -187,16 +190,19 @@ const handleLogin = async () => {
         errors.password = '비밀번호는 6자 이상이어야 합니다'
         return
     }
-
     // 로그인 처리
     isLoading.value = true
     try {
-        // TODO: 실제 로그인 API 호출
-        await new Promise(resolve => setTimeout(resolve, 1500))
-        console.log('로그인 시도:', state)
-        // router.push('/home')
+        await auth.login({ email: state.id, password: state.password })
+        const redirect = (route.query.redirect as string) || undefined
+        if (redirect) {
+            router.replace(redirect)
+        } else {
+            router.push({ name: 'home' })
+        }
     } catch (error) {
         console.error('로그인 실패:', error)
+        errors.password = '이메일 또는 비밀번호가 올바르지 않습니다'
     } finally {
         isLoading.value = false
     }
@@ -221,7 +227,6 @@ const handleSocialLogin = (provider: string) => {
     width: 100%;
     max-width: 1100px;
     min-height: 550px;
-    max-height: calc(100vh - 100px);
     background: $white;
     border-radius: $radius-xl;
     overflow: hidden;

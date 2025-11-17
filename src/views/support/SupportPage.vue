@@ -12,7 +12,7 @@
           <BaseButton size="large" variant="primary" @click="scrollToContact">
             상담 연결하기
           </BaseButton>
-          <BaseButton size="large" variant="secondary" outlined @click="router.push({ name: 'mypage' })">
+          <BaseButton size="large" variant="light-brown" outlined @click="router.push({ name: 'mypage' })">
             마이페이지 바로가기
           </BaseButton>
         </div>

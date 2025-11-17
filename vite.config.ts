@@ -53,6 +53,7 @@ export default defineConfig({
       '@common': fileURLToPath(new URL('./src/common', import.meta.url)),
       '@router': fileURLToPath(new URL('./src/router', import.meta.url)),
       '@store': fileURLToPath(new URL('./src/store', import.meta.url)),
+      '@services': fileURLToPath(new URL('./src/services', import.meta.url)),
     }
   }
 })

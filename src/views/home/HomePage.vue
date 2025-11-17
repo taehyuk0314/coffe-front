@@ -20,7 +20,7 @@
           />
           <BaseButton
             label="베스트 상품 보기"
-            variant="secondary"
+            variant="light-brown"
             size="large"
             outlined
             @click="router.push({ name: 'products', query: { type: 'best' }})"

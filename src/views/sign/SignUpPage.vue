@@ -295,7 +295,6 @@ const handleSignUp = async () => {
     width: 100%;
     max-width: 1100px;
     min-height: 600px;
-    max-height: calc(100vh - 100px);
     background: white;
     border-radius: 1.5rem;
     overflow: hidden;

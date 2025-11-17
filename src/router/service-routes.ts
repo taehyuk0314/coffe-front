@@ -43,26 +43,36 @@ export const serviceRoutes: RouteRecordRaw[] = [
     {
         path: '/mypage',
         name: 'mypage',
-        component: ()=> import('@/views/mypage/MyPage.vue')
+        component: ()=> import('@/views/mypage/MyPage.vue'),
+        meta: { requiresAuth: true }
     },
     {
         path: '/mypage/edit',
         name: 'profileEdit',
-        component: ()=> import('@/views/mypage/ProfileEditPage.vue')
+        component: ()=> import('@/views/mypage/ProfileEditPage.vue'),
+        meta: { requiresAuth: true }
     },
     {
         path: '/cart',
         name: 'cart',
-        component: ()=> import('@/views/cart/CartPage.vue')
+        component: ()=> import('@/views/cart/CartPage.vue'),
+        meta: { requiresAuth: true }
     },
     {
         path: '/payment',
         name: 'payment',
-        component: ()=> import('@/views/payment/PaymentPage.vue')
+        component: ()=> import('@/views/payment/PaymentPage.vue'),
+        meta: { requiresAuth: true }
     },
     {
         path: '/orders/:id',
         name: 'orderDetail',
-        component: ()=> import('@/views/order/OrderDetailPage.vue')
+        component: ()=> import('@/views/order/OrderDetailPage.vue'),
+        meta: { requiresAuth: true }
+    },
+    {
+        path: '/search',
+        name: 'search',
+        component: ()=> import('@/views/search/SearchResultsPage.vue')
     }
 ];

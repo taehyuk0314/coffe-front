@@ -135,8 +135,10 @@ const navRoute = computed(() => [
 ])
 
 const onSearch = () => {
-    console.log('검색:', state.searchQuery)
-    // TODO: 검색 기능 구현
+    const q = state.searchQuery?.trim?.()
+    if (!q) return
+    router.push({ name: 'search', query: { q, page: 1 } })
+    state.drawer = false
 }
 </script>
 
